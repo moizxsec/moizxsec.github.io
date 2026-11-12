@@ -49,6 +49,30 @@ const s = stats(await getPublished());
             <li>LLM / agent security: prompt-injection defense, dual-LLM cascades, automated CVE triage</li>
           </ul>
 
+          <h2 id="certifications">Certifications</h2>
+          <ul class="not-prose space-y-3 my-4 list-none pl-0">
+            <li class="panel p-4 flex items-center gap-4">
+              <img
+                src="/images/certs/oscp-plus.png"
+                alt="OffSec Certified Professional+ (OSCP+) badge"
+                width="64"
+                height="64"
+                loading="lazy"
+                class="w-16 h-16 shrink-0"
+              />
+              <div class="min-w-0">
+                <p class="text-fg font-medium">OffSec Certified Professional+ (OSCP+)</p>
+                <p class="text-muted text-sm">OffSec &mdash; hands-on penetration testing certification (PEN-200). Issued November&nbsp;2026.</p>
+                <a
+                  href="https://credentials.offsec.com/362b7ebe-7e8f-47b4-bd03-6b95589f0a00"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-accent text-sm hover:underline"
+                >Verify credential &nearr;</a>
+              </div>
+            </li>
+          </ul>
+
           <h2 id="open-source-contributions">Open source contributions</h2>
           <ul>
             <li>
@@ -89,6 +113,7 @@ const s = stats(await getPublished());
           <dl class="p-4 font-mono text-xs space-y-2">
             <div class="flex justify-between gap-3"><dt class="text-faint">handle</dt><dd class="text-fg">{SITE.handle}</dd></div>
             <div class="flex justify-between gap-3"><dt class="text-faint">role</dt><dd class="text-fg text-right">AppSec engineer</dd></div>
+            <div class="flex justify-between gap-3"><dt class="text-faint">certs</dt><dd class="text-fg text-right"><a href="https://credentials.offsec.com/362b7ebe-7e8f-47b4-bd03-6b95589f0a00" target="_blank" rel="noopener" class="hover:text-accent transition-colors">OSCP+</a></dd></div>
             <div class="flex justify-between gap-3"><dt class="text-faint">base</dt><dd class="text-fg">{SITE.location}</dd></div>
             <div class="flex justify-between gap-3"><dt class="text-faint">advisories</dt><dd class="text-fg tabular-nums"><a href="/advisories/" class="hover:text-accent transition-colors">{s.advisories}</a></dd></div>
             <div class="flex justify-between gap-3"><dt class="text-faint">writeups</dt><dd class="text-fg tabular-nums"><a href="/writeups/" class="hover:text-accent transition-colors">{s.writeups}</a></dd></div>
